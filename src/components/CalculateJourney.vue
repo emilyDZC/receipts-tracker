@@ -124,7 +124,7 @@
               required
               class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
             >
-            <p class="text-xs text-gray-500 mt-1">HMRC: £0.45/mile</p>
+            <p class="text-xs text-gray-500 mt-1">HMRC: £0.55/mile</p>
           </div>
         </div>
 
@@ -263,7 +263,7 @@ const selectedDestinationLocationId = ref('')
 
 const origin = ref('')
 const destination = ref('')
-const mileageRate = ref(0.45)
+const mileageRate = ref(0.55)
 const journeyDate = ref(new Date().toISOString().slice(0, 10)) // YYYY-MM-DD
 const notes = ref('')
 const work = ref('')
